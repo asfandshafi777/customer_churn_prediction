@@ -1,0 +1,17 @@
+Rank,Parameters,Mean ROC-AUC,Std ROC-AUC
+1,"{'model': RandomForestClassifier(class_weight='balanced', random_state=42), 'model__max_depth': 6, 'model__min_samples_leaf': 1, 'model__n_estimators': 400}",0.8464355000773558,0.01034570966437129
+2,"{'model': RandomForestClassifier(class_weight='balanced', random_state=42), 'model__max_depth': 6, 'model__min_samples_leaf': 5, 'model__n_estimators': 400}",0.8463961945207503,0.010193502327523979
+3,"{'model': RandomForestClassifier(class_weight='balanced', random_state=42), 'model__max_depth': 6, 'model__min_samples_leaf': 5, 'model__n_estimators': 200}",0.8463626200781704,0.009983825445431874
+4,"{'model': LogisticRegression(class_weight='balanced', max_iter=1000), 'model__C': 10}",0.8462193813010874,0.012724140518868233
+5,"{'model': RandomForestClassifier(class_weight='balanced', random_state=42), 'model__max_depth': 6, 'model__min_samples_leaf': 1, 'model__n_estimators': 200}",0.8462078345764684,0.010475151465317814
+6,"{'model': LogisticRegression(class_weight='balanced', max_iter=1000), 'model__C': 1}",0.8459527189246974,0.012409919912800488
+7,"{'model': RandomForestClassifier(class_weight='balanced', random_state=42), 'model__max_depth': 12, 'model__min_samples_leaf': 5, 'model__n_estimators': 400}",0.8457329184424867,0.009342692064192514
+8,"{'model': LogisticRegression(class_weight='balanced', max_iter=1000), 'model__C': 0.1}",0.8455048460881832,0.011861861776074048
+9,"{'model': RandomForestClassifier(class_weight='balanced', random_state=42), 'model__max_depth': None, 'model__min_samples_leaf': 5, 'model__n_estimators': 400}",0.8453902150161205,0.009372575831823562
+10,"{'model': RandomForestClassifier(class_weight='balanced', random_state=42), 'model__max_depth': 12, 'model__min_samples_leaf': 5, 'model__n_estimators': 200}",0.845185145265034,0.009652359514452959
+11,"{'model': RandomForestClassifier(class_weight='balanced', random_state=42), 'model__max_depth': None, 'model__min_samples_leaf': 5, 'model__n_estimators': 200}",0.8449612059162602,0.009769105588926312
+12,"{'model': LogisticRegression(class_weight='balanced', max_iter=1000), 'model__C': 0.01}",0.843923847902974,0.011006638494183539
+13,"{'model': RandomForestClassifier(class_weight='balanced', random_state=42), 'model__max_depth': 12, 'model__min_samples_leaf': 1, 'model__n_estimators': 400}",0.8373401605778635,0.00888322604383034
+14,"{'model': RandomForestClassifier(class_weight='balanced', random_state=42), 'model__max_depth': 12, 'model__min_samples_leaf': 1, 'model__n_estimators': 200}",0.8367679976859076,0.008438846436978948
+15,"{'model': RandomForestClassifier(class_weight='balanced', random_state=42), 'model__max_depth': None, 'model__min_samples_leaf': 1, 'model__n_estimators': 400}",0.8232830326730547,0.010867114353075262
+16,"{'model': RandomForestClassifier(class_weight='balanced', random_state=42), 'model__max_depth': None, 'model__min_samples_leaf': 1, 'model__n_estimators': 200}",0.8223441566305747,0.010281837796240855
